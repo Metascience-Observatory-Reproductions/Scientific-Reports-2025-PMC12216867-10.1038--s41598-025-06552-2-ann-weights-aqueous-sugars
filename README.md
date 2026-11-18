@@ -12,6 +12,10 @@
 Ibrahim S. K., Albadr R. J., Sur D., Yadav A., Menon S. V., Shit D., Supriya S., Panigrahi R., Taher W. M., Alwan M., Jawad M. J., Mushtaq H. "Prediction of thermodynamic properties of aqueous carbohydrates solution using the PHSC and ANN models." *Scientific Reports* 2025; 15: 21539.
 [doi:10.1038/s41598-025-06552-2](https://doi.org/10.1038/s41598-025-06552-2) · [Europe PMC](https://europepmc.org/article/PMC/PMC12216867).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 3 (section "The ANN approach") has 32 rows (neurons) and, per row: six weights headed `Tc`, `Vc`, `Tm`, `ΔHm`, `Molality`, `T`, a hidden-layer bias, three output-layer weights headed φ, γ, a_w, and, in the first three rows only, the three output-layer biases. The text around it says:
@@ -198,7 +202,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated.** None in the article.
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
